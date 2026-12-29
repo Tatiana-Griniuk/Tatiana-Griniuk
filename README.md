@@ -1,54 +1,121 @@
-### Hi there 👋
+# hey, i'm tatiana 👋
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=IBM+Plex+Sans&weight=700&size=30&duration=1500&pause=1000&color=F78613&background=6ECF4200&center=true&multiline=true&width=500&height=120&lines=HI+THERE!;MY+NAME+IS+TATIANA;I'M+QA+AUTOMATION+ENGINEER" alt="Typing SVG" /></a> 
+### **qa automation engineer · manual + automation · magento 2 and e-commerce** · open to b2b contracts, full-time or part-time
 
-Feel free to learn more & connect with me:
-[![Linkedin](https://i.stack.imgur.com/gVE0j.png) Linkedin](https://www.linkedin.com/in/tatiana-griniuk/) &nbsp;
-<hr> 
+---
 
- - ⚛️ Deep understanding of Software Development Life Cycle (SDLC), Software Testing Life Cycle (STLC) and Defect Life Cycle including methodologies like Agile   and Waterfall.
-<br /> <br />
--  🖱️   Coordinate with development teams and software engineers to recommend solutions to maximize performance and efficiency.
-<br /> <br />
--  🥇  Proficient knowledge in various types of testing like Functional, Regression, Black/White Box, Performance, and End-to-End.
-<br /> <br />
--  ⚜️Build Automation scripts.
-<br /> <br />
--  📑  Hands-on experience in bug tracking tool JIRA and the preparation of detailed, comprehensive and well-structured testing documentation from scratch.
-<br /> <br />
--  🍎  Extensive knowledge in understanding Business Requirements Document, Functional Requirements Document, and Software Requirement Specifications.
+7+ years in it, testing web applications and e-commerce platforms for international teams. i plan testing from the strategy down to the release report, write automated regression in playwright and pytest, and keep api checks next to ui tests so a failing build points at the right layer.
 
-## ⚡  Technologies and tools I work with:
+one of my stronger niches is magento 2 - complex multi-store setups, custom checkout flows, product grid validation at scale. i also use chatgpt and claude to draft test cases faster and review every one against the real app.
 
-<img src="https://img.shields.io/badge/Python-FFD43B?style=for-the-badge&logo=python&logoColor=blue" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/JavaScript-323330?style=for-the-badge&logo=javascript&logoColor=F7DF1E" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/MySQL-005C84?style=for-the-badge&logo=mysql&logoColor=white" height="30" /> &nbsp;
+wrocław-based, remote or on-site, b2b with vat invoice.
 
-<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=Postman&logoColor=white" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=Selenium&logoColor=white" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/PyCharm-000000.svg?&style=for-the-badge&logo=PyCharm&logoColor=white" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/WebStorm-000000?style=for-the-badge&logo=WebStorm&logoColor=white" height="30" /> &nbsp;
+---
 
-<img src="https://img.shields.io/badge/Jira-0052CC?style=for-the-badge&logo=Jira&logoColor=white" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/GitHub-100000?style=for-the-badge&logo=github&logoColor=white" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/GIT-E44C30?style=for-the-badge&logo=git&logoColor=white" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/windows%20terminal-4D4D4D?style=for-the-badge&logo=windows%20terminal&logoColor=white" height="30" /> &nbsp;
+## tech stack
 
-<img src="https://img.shields.io/badge/Codewars-B1361E?style=for-the-badge&logo=Codewars&logoColor=white" alt="cwlogo" title="cw" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/-Hackerrank-2EC866?style=for-the-badge&logo=HackerRank&logoColor=white" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/-Sololearn-3a464b?style=for-the-badge&logo=Sololearn&logoColor=white" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/Stack_Overflow-FE7A16?style=for-the-badge&logo=stack-overflow&logoColor=white" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/Slack-4A154B?style=for-the-badge&logo=slack&logoColor=white" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/Zoom-2D8CFF?style=for-the-badge&logo=zoom&logoColor=white" height="30" /> &nbsp;
+**automation**
 
-<img src="https://img.shields.io/badge/VirtualBox-21416b?style=for-the-badge&logo=VirtualBox&logoColor=white" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/sublime_text-%23575757.svg?&style=for-the-badge&logo=sublime-text&logoColor=important" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/Snyk-4C4A73?style=for-the-badge&logo=snyk&logoColor=white" height="30" /> &nbsp;
-<img src="https://img.shields.io/badge/Lighthouse-F44B21?style=for-the-badge&logo=Lighthouse&logoColor=white" height="30" /> &nbsp;
-<br /> <br /> <br />
+![Playwright](https://img.shields.io/badge/-Playwright-2EAD33?style=for-the-badge&logo=playwright&logoColor=white) ![Pytest](https://img.shields.io/badge/-Pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white) ![Selenium](https://img.shields.io/badge/-Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white) ![Cypress](https://img.shields.io/badge/-Cypress-17202C?style=for-the-badge&logo=cypress&logoColor=white) ![Appium](https://img.shields.io/badge/-Appium-662D91?style=for-the-badge&logo=appium&logoColor=white) ![Python](https://img.shields.io/badge/-Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
 
+**api & data**
 
-<img src="https://thumbs.gfycat.com/ActiveEmotionalArcticduck-size_restricted.gif" height="250" /> &nbsp;
+![Postman](https://img.shields.io/badge/-Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Swagger](https://img.shields.io/badge/-Swagger-85EA2D?style=for-the-badge&logo=swagger&logoColor=black) ![REST](https://img.shields.io/badge/-REST%20APIs-005571?style=for-the-badge&logo=fastapi&logoColor=white) ![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white) ![SQL](https://img.shields.io/badge/-SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
 
+**ci & infra**
+
+![GitHub Actions](https://img.shields.io/badge/-GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white) ![Jenkins](https://img.shields.io/badge/-Jenkins-D24939?style=for-the-badge&logo=jenkins&logoColor=white) ![GitLab CI](https://img.shields.io/badge/-GitLab%20CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+**e-commerce platforms**
+
+![Magento 2](https://img.shields.io/badge/-Magento%202-EE672F?style=for-the-badge&logo=magento&logoColor=white) ![WooCommerce](https://img.shields.io/badge/-WooCommerce-96588A?style=for-the-badge&logo=woocommerce&logoColor=white) ![Shopify](https://img.shields.io/badge/-Shopify-7AB55C?style=for-the-badge&logo=shopify&logoColor=white) ![Stripe](https://img.shields.io/badge/-Stripe-635BFF?style=for-the-badge&logo=stripe&logoColor=white)
+
+**cross-browser & mobile**
+
+![BrowserStack](https://img.shields.io/badge/-BrowserStack-E66F32?style=for-the-badge&logo=browserstack&logoColor=white) ![Chrome](https://img.shields.io/badge/-Chrome-4285F4?style=for-the-badge&logo=googlechrome&logoColor=white) ![Firefox](https://img.shields.io/badge/-Firefox-FF7139?style=for-the-badge&logo=firefoxbrowser&logoColor=white) ![Safari](https://img.shields.io/badge/-Safari-000000?style=for-the-badge&logo=safari&logoColor=white) ![Edge](https://img.shields.io/badge/-Edge-0078D7?style=for-the-badge&logo=microsoftedge&logoColor=white)
+
+**performance & security**
+
+![Lighthouse](https://img.shields.io/badge/-Lighthouse-F44B21?style=for-the-badge&logo=lighthouse&logoColor=white) ![GTMetrix](https://img.shields.io/badge/-GTMetrix-FF6B00?style=for-the-badge&logoColor=white) ![JMeter](https://img.shields.io/badge/-JMeter-D22128?style=for-the-badge&logo=apachejmeter&logoColor=white) ![k6](https://img.shields.io/badge/-k6-7D64FF?style=for-the-badge&logo=k6&logoColor=white) ![Snyk](https://img.shields.io/badge/-Snyk-4C4A73?style=for-the-badge&logo=snyk&logoColor=white)
+
+**ai-assisted qa**
+
+![ChatGPT](https://img.shields.io/badge/-ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white) ![Claude](https://img.shields.io/badge/-Claude-D97757?style=for-the-badge&logo=anthropic&logoColor=white)
+
+**process & tracking**
+
+![Jira](https://img.shields.io/badge/-Jira-0052CC?style=for-the-badge&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/-Confluence-172B4D?style=for-the-badge&logo=confluence&logoColor=white) ![Agile](https://img.shields.io/badge/-Agile%20/%20Scrum-7CB342?style=for-the-badge&logoColor=white) ![TestRail](https://img.shields.io/badge/-TestRail-65C179?style=for-the-badge&logoColor=white) ![Git](https://img.shields.io/badge/-Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/-GitHub-100000?style=for-the-badge&logo=github&logoColor=white)
+
+---
+
+## what i test
+
+- **web apps** client / server, single-page, multi-step forms, checkout, dashboards
+- **e-commerce** magento 2 multi-store, woocommerce, shopify - carts, payment (stripe), coupons, product grids
+- **apis** rest, graphql, microservices, webhook flows
+- **mobile web** responsive, touch, ios / android via browserstack and appium
+- **integrations** third-party apis, identity flows, erp sync
+- **performance & accessibility** lighthouse 90+, wcag, load with jmeter and k6
+
+---
+
+## what i bring
+
+- **test strategy and docs** test plans, test cases with clear steps and expected results, traceability matrix, release reports. built qa documentation from scratch for small teams, improved team throughput by roughly 150%.
+- **automation** playwright + pytest, page object, stable `data-test` locators, parallel and independent tests, headless in ci, screenshots and traces on failure.
+- **api coverage** postman collections and swagger-driven checks run alongside ui tests so a red build points at the right layer.
+- **e-commerce specific** product grid at scale, checkout edge cases, stripe failure modes (declined, 3ds, refunds), multi-store configs for magento 2.
+- **cross-browser confidence** chrome / firefox / safari / edge on windows and macos, mobile web via browserstack.
+- **ai-augmented speed** chatgpt and claude for drafts and debugging, with judgement on what makes it to the suite. new-suite setup time cut by around half.
+
+---
+
+## experience
+
+**qa automation engineer @ international product agency** · 2021-present
+
+testing enterprise web apps and e-commerce platforms. ui + api suites, ci on github actions and gitlab, cross-browser via browserstack, stripe flow validation, magento 2 multi-store coverage, consistent lighthouse 90-100 and wcag compliance.
+
+**qa engineer · manual + automation** · 2019-2021
+
+web and mobile applications across client projects, test documentation, bug reporting, selenium + python automation, ci integration.
+
+**junior to mid qa engineer** · 2017-2019
+
+started in manual testing, moved into automation with selenium + python, built up e-commerce testing specialization on magento 2 and woocommerce.
+
+---
+
+## featured work
+
+### `qa-automation-samples`
+
+playwright + typescript, pytest + playwright (python) with page objects, api tests with `requests`. both suites run on every push via github actions.
+
+[Live code](https://github.com/tatiana-griniuk/qa-automation-samples) · mirrors the samples on the [automation page](https://tatiana-griniuk.vercel.app/automation) of my portfolio.
+
+### portfolio site
+
+qa portfolio with manual qa samples (test plan, test cases, bug report, traceability matrix), automation samples (playwright, pytest, api tests, ci workflow), and downloadable cvs for manual and automation tracks.
+
+[tatiana-griniuk.vercel.app](https://tatiana-griniuk.vercel.app)
+
+---
+
+## languages
+
+<p>
+  <img src="./flags/en.svg" width="24" height="16" alt="EN" /> EN &nbsp;&nbsp;
+  <img src="./flags/pl.svg" width="24" height="16" alt="PL" /> PL &nbsp;&nbsp;
+  <img src="./flags/ru.svg" width="24" height="16" alt="RU" /> RU
+</p>
+
+---
+
+## let's connect
+
+[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/tatiana-griniuk) [![Email](https://img.shields.io/badge/-Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:griniuktatiana@gmail.com) [![Portfolio](https://img.shields.io/badge/-Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://tatiana-griniuk.vercel.app)
+
+---
+
+*b2b (vat invoice) · full-time or part-time (4-6h / day) · remote or wrocław · immediate start*
