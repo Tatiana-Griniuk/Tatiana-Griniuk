@@ -1,12 +1,12 @@
 # hey, i'm tatiana 👋
 
-### **qa automation engineer · manual + automation · magento 2 and e-commerce** · open to b2b contracts, full-time or part-time
+### **senior qa automation engineer · playwright, api testing, ai-powered qa** · open to b2b contracts, full-time or part-time
 
 ---
 
-7+ years in it, testing web applications and e-commerce platforms for international teams. i plan testing from the strategy down to the release report, write automated regression in playwright and pytest, and keep api checks next to ui tests so a failing build points at the right layer.
+7+ years in it, testing web applications for international teams. i plan testing from the strategy down to the release report, write automated regression in playwright and pytest, and keep api checks next to ui tests so a failing build points at the right layer.
 
-one of my stronger niches is magento 2 - complex multi-store setups, custom checkout flows, product grid validation at scale. i also use chatgpt and claude to draft test cases faster and review every one against the real app.
+my current focus is playwright + pytest for cross-browser automation, postman + pytest for rest and graphql api testing, and ai-augmented qa using claude and chatgpt for test case generation and auto-healing locators. i also have strong e-commerce experience across woocommerce, shopify, magento 2 and wordpress, including stripe checkout flows.
 
 wrocław-based, remote or on-site, b2b with vat invoice.
 
@@ -51,8 +51,8 @@ wrocław-based, remote or on-site, b2b with vat invoice.
 ## what i test
 
 - **web apps** client / server, single-page, multi-step forms, checkout, dashboards
-- **e-commerce** magento 2 multi-store, woocommerce, shopify - carts, payment (stripe), coupons, product grids
 - **apis** rest, graphql, microservices, webhook flows
+- **e-commerce** woocommerce, shopify, magento 2 - carts, payment (stripe), coupons, product grids
 - **mobile web** responsive, touch, ios / android via browserstack and appium
 - **integrations** third-party apis, identity flows, erp sync
 - **performance & accessibility** lighthouse 90+, wcag, load with jmeter and k6
@@ -64,7 +64,7 @@ wrocław-based, remote or on-site, b2b with vat invoice.
 - **test strategy and docs** test plans, test cases with clear steps and expected results, traceability matrix, release reports. built qa documentation from scratch for small teams, improved team throughput by roughly 150%.
 - **automation** playwright + pytest, page object, stable `data-test` locators, parallel and independent tests, headless in ci, screenshots and traces on failure.
 - **api coverage** postman collections and swagger-driven checks run alongside ui tests so a red build points at the right layer.
-- **e-commerce specific** product grid at scale, checkout edge cases, stripe failure modes (declined, 3ds, refunds), multi-store configs for magento 2.
+- **e-commerce experience** product grid at scale, checkout edge cases, stripe failure modes (declined, 3ds, refunds), across woocommerce, shopify and magento 2.
 - **cross-browser confidence** chrome / firefox / safari / edge on windows and macos, mobile web via browserstack.
 - **ai-augmented speed** chatgpt and claude for drafts and debugging, with judgement on what makes it to the suite. new-suite setup time cut by around half.
 
@@ -74,7 +74,7 @@ wrocław-based, remote or on-site, b2b with vat invoice.
 
 **qa automation engineer @ international product agency** · 2021-present
 
-testing enterprise web apps and e-commerce platforms. ui + api suites, ci on github actions and gitlab, cross-browser via browserstack, stripe flow validation, magento 2 multi-store coverage, consistent lighthouse 90-100 and wcag compliance.
+testing enterprise web apps and e-commerce platforms. playwright + pytest ui suites, postman + pytest api coverage, ci on github actions and gitlab, cross-browser via browserstack, stripe flow validation, ai-augmented test case generation with claude. consistent lighthouse 90-100 and wcag compliance.
 
 **qa engineer · manual + automation** · 2019-2021
 
@@ -82,7 +82,7 @@ web and mobile applications across client projects, test documentation, bug repo
 
 **junior to mid qa engineer** · 2017-2019
 
-started in manual testing, moved into automation with selenium + python, built up e-commerce testing specialization on magento 2 and woocommerce.
+started in manual testing, moved into automation with selenium + python, gained early e-commerce testing experience on woocommerce and magento 2.
 
 ---
 
